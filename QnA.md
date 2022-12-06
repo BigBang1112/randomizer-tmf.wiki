@@ -2,7 +2,16 @@ The most common questions are answered here.
 
 **Issues related to Linux are not supported currently.**
 
-# I don't see the small windows/panels/modules above my game!
+# What is my installation directory?
+
+### A directory where the TmForever.exe is located.
+
+- **If you don't use Steam**, your installation directory is probably `C:/Program Files/TmNationsForever` or `C:/Program Files/TmUnitedForever`.
+  - You can also find the location when right-clicking on the game shortcut -> Properties -> Path (excluding the `TmForever.exe` text at the end).
+- **If you use Steam**, your installation directory is in `Steam/steamapps/common/TrackMania Nations` or `Steam/steamapps/common/TrackMania United`.
+  - You can also find the location when right-clicking on the game in your Library -> Properties... -> Local Files -> Browse...
+
+# Why don't I see the small windows/panels/modules above my game?
 
 ### Your game is in fullscreen mode.
 
