@@ -18,7 +18,7 @@ The most common questions are answered here.
 Fullscreen disallows other windows to render through and is not supported within Randomizer TMF.
 
 - **In the top-right corner of the TmForever game, click on the two squares (two windows) button to make the game windowed.**
-- **If you want to resize the window, resize *INDIVIDUAL SIDES*, do not drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in another question).
+- **If you want to resize the window, resize *INDIVIDUAL SIDES*, do not drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in [a different question](#why-my-game-changes-its-resolution-when-the-map-starts-or-is-switched)).
 
 This should be enough for the small windows/panels/modules to show up. In case they don't, in the taskbar (at the bottom of the screen), click on all of the individual window/panel/module instances for them to reappear.
 
@@ -37,7 +37,17 @@ To fix this currently, you can simply put the small windows/panels/modules next 
 
 # Why the map has not been skipped when it should be?
 
-**The session is not lost yet!**
+**The session is not lost yet!** This can happen in two ways, which can happen in multiple scenarios:
+
+- **The map does not change at all:**
+  - **The game was paused (you probably pressed ESC) during the map change.**  In this scenario, the game will not wake up without your help:
+    - **UNPAUSE the game, then click on the RELOAD MAP button.**
+- The map does not change until pressing something. **Just press Enter or your respawn key** to skip this game state. The events include:
+  - **When earning a medal**
+  - **When buttons are not revealed after finishing a run with no new medal.**
+  - When map intro is played
+  - When the game is paused (see the solution above)
+  - ... more that are undiscovered
 
 # Why my game changes its resolution when the map starts (or is switched)?
 
@@ -45,5 +55,8 @@ Before this happened, **you probably dragged the game window to the top of the s
 
 You **have to** resize the **individual sides** of the window instead to roughly match the maximized version. **This is also necessary with the Borderless Gaming approach,** otherwise the borderless mode will break down.
 
-A map switch somehow de-maximizes the game when in windowed mode. If anyone knows an EXE argument that can control this behaviour, let me know in Issues.
+A map switch somehow de-maximizes the game when in windowed mode. If anyone knows an EXE argument that can control this behavior, let me know in Issues.
 
+# Why is the timer running during map load?
+
+TODO
