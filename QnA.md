@@ -18,7 +18,7 @@ The most common questions are answered here.
 Fullscreen disallows other windows to render through. Showing Randomizer TMF user interface above **on top** of fullscreen mode is **not supported**.
 
 - **In the top-right corner of the TmForever game, click on the two squares (two windows) button to make the game windowed.**
-- **If you want to resize the window, resize *INDIVIDUAL SIDES*, do NOT drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in [a different question](#why-my-game-changes-its-resolution-when-the-map-starts-or-is-switched)).
+- **If you want to resize the window, resize *INDIVIDUAL SIDES* to what would roughly represent the maximization, do NOT drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in [a different question](#why-my-game-changes-its-resolution-when-the-map-starts-or-is-switched)).
 
 This should be enough for the small windows/panels/modules to show up. In case they don't, in the taskbar (at the bottom of the screen), click on all of the individual window/panel/module instances for them to reappear.
 
