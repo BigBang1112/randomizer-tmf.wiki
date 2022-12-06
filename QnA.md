@@ -15,15 +15,16 @@ This should be enough for the small windows/panels/modules to show up. In case t
 
 **If you don't like being in windowed mode**, you have two alternatives:
 
-- Make the game windowed according to the two steps above. Then, install [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6) (or support it through [Steam](https://store.steampowered.com/app/388080/Borderless_Gaming/)). After opening it, in the Applications section, find and click on the application called TrackMania Nations Forever or TrackMania United Forever
-- Move the small windows/panels/modules to your second monitor.
-  - One
+- **Borderless window**
+  - Make the game windowed according to the two steps above. Then, install [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6) (or support it through [Steam](https://store.steampowered.com/app/388080/Borderless_Gaming/)). After opening it, in the Applications section, find and click on the application called `TrackMania Nations Forever [TmForever]`/`TrackMania United Forever [TmForever]`. Then, click on the button with the outer arrows (arrows pointing out) in the middle of the app. This will simulate borderless experience for the little cost of graphical quality, which allows the modules to show up in the front.
+- Stay in fullscreen mode and move the small windows/panels/modules to your second monitor.
+  - One disadvantage is that interacting with the small windows/panels/modules will minimize the game. This luckily isn't a big deal with the SKIP button, as it will bring the game back up when the map is launched.
 
 ## My game isn't in fullscreen mode though!
 
 TmForever might be set as the topmost application on your operating system in some way. In default Windows 10 OS configuration, this does not happen.
 
-To fix this currently, you can simply put the small windows/panels/modules next to the game window, or on the other monitor. Other monitor will allow you to use fullscreen.
+To fix this currently, you can simply put the small windows/panels/modules next to the game window, or on the other monitor. Second monitor will allow you to use fullscreen.
 
 # The map has not been skipped when it should be!
 
