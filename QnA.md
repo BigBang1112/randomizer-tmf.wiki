@@ -33,7 +33,9 @@ This should be enough for the small windows/panels/modules to show up. In case t
 
 TmForever might be set as the topmost application on your operating system in some way. In default Windows 10 OS configuration, this does not happen.
 
-To fix this currently, you can simply put the small windows/panels/modules next to the game window, or on the other monitor. Second monitor will allow you to use fullscreen.
+To fix this currently, you can attempt the **Borderless window** solution explained above.
+
+Or simply put the small windows/panels/modules next to the game window, or on the other monitor. Second monitor will allow you to use regular fullscreen.
 
 # Why the map has not been skipped when it should be?
 
