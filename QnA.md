@@ -47,6 +47,7 @@ To fix this currently, you can simply put the small windows/panels/modules next 
   - **When buttons are not revealed after finishing a run with no new medal.**
   - When map intro is played
   - When the game is paused (see the solution above)
+  - When you're not logged ingame
   - ... more that are undiscovered
 
 # Why my game changes its resolution when the map starts (or is switched)?
