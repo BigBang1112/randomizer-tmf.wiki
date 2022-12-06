@@ -18,14 +18,14 @@ The most common questions are answered here.
 Fullscreen disallows other windows to render through. Showing Randomizer TMF user interface above **on top** of fullscreen mode is **not supported**.
 
 - **In the top-right corner of the TmForever game, click on the two squares (two windows) button to make the game windowed.**
-- **If you want to resize the window, resize *INDIVIDUAL SIDES*, do not drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in [a different question](#why-my-game-changes-its-resolution-when-the-map-starts-or-is-switched)).
+- **If you want to resize the window, resize *INDIVIDUAL SIDES*, do NOT drag the game window at the top of the screen so the OS automatically maximizes the window for you** (the reason why is this resize approach necessary is explained in [a different question](#why-my-game-changes-its-resolution-when-the-map-starts-or-is-switched)).
 
 This should be enough for the small windows/panels/modules to show up. In case they don't, in the taskbar (at the bottom of the screen), click on all of the individual window/panel/module instances for them to reappear.
 
 **If you don't like being in windowed mode**, you have two alternatives:
 
 - **Borderless window**
-  - Make the game windowed according to the two steps above. Then, install [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6) (or support it through [Steam](https://store.steampowered.com/app/388080/Borderless_Gaming/)). After opening it, in the Applications section, find and click on the application called `TrackMania Nations Forever [TmForever]`/`TrackMania United Forever [TmForever]`. Then, click on the button with the outer arrows (arrows pointing out) in the middle of the app. This will simulate fullscreen experience for the little cost of graphical quality, which allows the modules to show up in the front.
+  - Make the game windowed according to the two steps above (please pay attention to window resizing). Then, install [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming/releases/tag/9.5.6) (or support it through [Steam](https://store.steampowered.com/app/388080/Borderless_Gaming/)). After opening it, in the Applications section, find and click on the application called `TrackMania Nations Forever [TmForever]`/`TrackMania United Forever [TmForever]`. Then, click on the button with the outer arrows (arrows pointing out) in the middle of the app. This will simulate fullscreen experience for the little cost of graphical quality, which allows the modules to show up in the front.
 - Stay in fullscreen mode and move the small windows/panels/modules to your second monitor.
   - One disadvantage is that interacting with the small windows/panels/modules will minimize the game. This luckily isn't a big deal with the SKIP button, as it will bring the game back up when the map is launched.
 
