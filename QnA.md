@@ -60,3 +60,7 @@ A map switch somehow de-maximizes the game when in windowed mode. If anyone know
 # Why is the timer running during map load?
 
 TODO
+
+# I accidentally left the map! How do I get back? I don't wanna search the map.
+
+**Click on the RELOAD MAP button.**
