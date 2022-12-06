@@ -1,0 +1,1 @@
+Welcome to Randomizer TMF wiki, explaining the idea behind the project (soon).
