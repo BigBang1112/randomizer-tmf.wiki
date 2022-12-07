@@ -82,4 +82,4 @@ In case you would prefer something like "guaranteed map loading time gap" (for e
 
 # I accidentally left the map! How do I get back? I don't wanna search the map.
 
-**Click on the RELOAD MAP button.**
+### **Click on the RELOAD MAP button.**
