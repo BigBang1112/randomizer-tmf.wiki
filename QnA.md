@@ -70,7 +70,7 @@ Because of this, **the timer won't get more accurate than this in Randomizer TMF
 
 ## Isn't it unfair?
 
-**At the loading screen, maybe.** If you're playing United randomizer, the loading screen can already give a good indicator by the shown environment in the picture. Some people perhaps see this advantage. But if you're playing a single environment randomizer, the loading screen is always the same, just taking longer or shorter.
+**At the loading screen, maybe.** If you're playing United randomizer, the loading screen can already give a good indicator by the shown environment in the picture. Some people perhaps see this as advantage. But if you're playing a single environment randomizer, the loading screen is always the same, just taking longer or shorter.
 
 After the map load before the start of the first run? I think not. You already have the map overview which defines the strategy a lot, and with the pause button combined, this could be abused to gain a "legitimate advantage".
 
