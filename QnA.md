@@ -54,7 +54,7 @@ Or simply put the small windows/panels/modules next to the game window, or on th
 
 # Why my game changes its resolution when the map starts (or is switched)?
 
-Before this happened, **you probably dragged the game window to the top of the screen and the OS automatically maximized the window for you.**
+### Before this happened, **you probably dragged the game window to the top of the screen and the OS automatically maximized the window for you.**
 
 You **have to** resize the **individual sides** of the window instead to roughly match the maximized version. **This is also necessary with the Borderless Gaming approach,** otherwise the borderless mode will break down.
 
@@ -62,7 +62,7 @@ A map switch somehow de-maximizes the game when in windowed mode. If anyone know
 
 # Why is the timer running during map load?
 
-**Because Randomizer TMF is not able to start it any later.**
+### **Because Randomizer TMF is not able to start it any later.**
 
 In the current idea of how the project works, there's no memory address interaction happening with the game, which would allow for some current game state reading. But instead, `TmForever.exe` is called with `/singleinst` and `/file=` arguments which allow for a relatively reliable switch to a different map without touching the dangerous parts of development. Because my understanding of the game's code is still very low and because there are valid concerns about why some parts of memory address interaction code shouldn't be open-source, I went for the `TmForever.exe` option. Unfortunately, once the switch to the next map is executed, there's no other response from the program that something is happening in the game, so the timer has to start at the latest possible point, which is in the middle of loading.
 
