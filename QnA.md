@@ -1,6 +1,6 @@
 The most common questions are answered here.
 
-**Issues related to Linux are not supported currently.**
+**Issues related to Linux are not supported on this page.**
 
 # What is my installation directory?
 
