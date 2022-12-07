@@ -62,7 +62,19 @@ A map switch somehow de-maximizes the game when in windowed mode. If anyone know
 
 # Why is the timer running during map load?
 
-TODO
+**Because Randomizer TMF is not able to start it any later.**
+
+In the current idea of how the project works, there's no memory address interaction happening with the game, which would allow for some current game state reading. But instead, `TmForever.exe` is called with `/singleinst` and `/file=` arguments which allow for a relatively reliable switch to a different map without touching the dangerous parts of development. Because my understanding of the game's code is still very low and because there are valid concerns about why some parts of memory address interaction code shouldn't be open-source, I went for the `TmForever.exe` option. Unfortunately, once the switch to the next map is executed, there's no other response from the program that something is happening in the game, so the timer has to start at the latest possible point, which is in the middle of loading.
+
+Because of this, **the timer won't get more accurate than this in Randomizer TMF.**
+
+## Isn't it unfair?
+
+**At the loading screen, maybe.** If you're playing United randomizer, the loading screen can already give a good indicator by the shown environment in the picture. Some people perhaps see this advantage. But if you're playing a single environment randomizer, the loading screen is always the same, just taking longer or shorter.
+
+After the map load before the start of the first run? I think not. You already have the map overview which defines the strategy a lot, and with the pause button combined, this could be abused to gain a "legitimate advantage".
+
+The timer is otherwise normally paused during the request of the map, because internet connection differences are clearly unfair. This case was possible to detect and implemented into the Randomizer TMF.
 
 # I accidentally left the map! How do I get back? I don't wanna search the map.
 
