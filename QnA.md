@@ -86,4 +86,4 @@ In case you would prefer something like "guaranteed map loading time gap" (for e
 
 # Why is the executable so big?
 
-It contains a lot of .NET runtime code and Avalonia framework code which makes it easier to distinguish files but mainly, not have to worry about installing anything additionally. There's was a lot of mess regarding that with my past projects so I attempt a different approach.
+It contains a lot of .NET runtime code and Avalonia framework code which makes it easier to distinguish files but mainly, not have to worry about installing anything additionally. There's was a lot of mess regarding that with my past projects so I attempted a different approach.
