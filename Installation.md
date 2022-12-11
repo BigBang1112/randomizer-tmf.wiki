@@ -2,7 +2,7 @@ This page describes the installation/update process.
 
 ### To install the app for the first time:
 
-- Download the ZIP file called `RandomizerTMF.[version].[your OS].zip`.
+- Download the ZIP file called `RandomizerTMF.[version].[your OS].zip` from the [latest release](https://github.com/BigBang1112/randomizer-tmf/releases).
 - Extract it anywhere on your desktop.
 - Open the `RandomizerTMF` folder.
 - Double click on `RandomizerTMF.exe`.
