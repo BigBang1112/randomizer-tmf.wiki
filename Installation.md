@@ -13,7 +13,7 @@ This page describes the installation/update process.
 ### To update the app with a new version:
 
 - Download the ZIP file called `RandomizerTMF.[version].[your OS].zip`.
-- Overwrite your previous `RandomizerTMF` folder with the new one in the ZIP file.
+- Overwrite your previous `RandomizerTMF` folder with the new one in the ZIP file. **You won't lose any data.**
 - Done!
 
 ### To improve your experience
