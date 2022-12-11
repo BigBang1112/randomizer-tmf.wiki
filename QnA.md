@@ -87,3 +87,9 @@ In case you would prefer something like "guaranteed map loading time gap" (for e
 # Why is the executable so big?
 
 It contains a lot of .NET runtime code and Avalonia framework code which makes it easier to distinguish files but mainly, not have to worry about installing anything additionally. There's was a lot of mess regarding that with my past projects so I attempted a different approach.
+
+# Is there any RMC leaderboard?
+
+Not yet. The project approaches the idea as freely as possible, and the community will decide how this goes. Anyone is free to create their sheet and maintain it.
+
+After 2000 downloads will be done on this project, I'll focus on online competition of the app - the online RMC leaderboard updated automatically for example.
