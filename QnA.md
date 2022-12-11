@@ -93,3 +93,7 @@ It contains a lot of .NET runtime code and Avalonia framework code which makes i
 Not yet. The project approaches the idea as freely as possible, and the community will decide how this goes. Anyone is free to create their sheet and maintain it.
 
 After 2000 downloads will be done on this project, I'll focus on online competition of the app - the online RMC leaderboard updated automatically for example.
+
+# Is there a pause button?
+
+No, there isn't, and there will likely never be. It could not only be a controversial element of the challenge, but it is also impossible to integrate fairly into the current idea of the project.
