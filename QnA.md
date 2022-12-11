@@ -11,7 +11,7 @@ The most common questions are answered here.
 - **If you use Steam**, your installation directory is `Steam/steamapps/common/TrackMania Nations Forever` or `Steam/steamapps/common/TrackMania United`.
   - You can also find the location when right-clicking on the game in your Library -> Properties... -> Local Files -> Browse...
 
-# Why I don't see the small windows/panels/modules above my game?
+# Why don't I see the small windows/panels/modules above my game?
 
 ### Your game is in fullscreen mode.
 
