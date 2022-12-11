@@ -46,7 +46,7 @@ Or simply put the small windows/panels/modules next to the game window, or on th
     - **UNPAUSE the game, then click on the RELOAD MAP button.**
 - The map does not change until pressing something. **Just press Enter or your respawn key** to skip this game state. The events include:
   - **When earning a medal**
-  - **When buttons are not revealed after finishing a run with no new medal.**
+  - **When map outro is played without the buttons revealed**
   - When map intro is played
   - When the game is paused (see the solution above)
   - When you're not logged ingame
