@@ -97,3 +97,7 @@ After 2000 downloads will be done on this project, I'll focus on online competit
 # Is there a pause button?
 
 No, there isn't, and there will likely never be. It could not only be a controversial element of the challenge, but it is also impossible to integrate fairly into the current idea of the project.
+
+# Can the small windows/panels/modules be even smaller?
+
+Not right now, but in the near future, I want to improve their responsiveness to be as best as possible.
