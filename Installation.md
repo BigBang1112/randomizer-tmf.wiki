@@ -5,7 +5,7 @@ This page describes the installation/update process.
 - Download the ZIP file called `RandomizerTMF.[version].[your OS].zip` from the [latest release](https://github.com/BigBang1112/randomizer-tmf/releases) in **Assets**.
 - Extract it anywhere on your desktop.
 - Open the `RandomizerTMF` folder.
-- Double click on `RandomizerTMF.exe`.
+- Double click on `RandomizerTMF.exe` if Windows, `RandomizerTMF` if Linux.
 - Initial configuration window pops up.
   - There, select your game installation folder (if you don't know see [here](https://github.com/BigBang1112/randomizer-tmf/wiki/QnA#what-is-my-installation-directory)).
 - Done! The app is now usable.
